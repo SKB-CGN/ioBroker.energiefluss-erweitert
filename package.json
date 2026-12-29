@@ -32,7 +32,7 @@
     "node": ">= 22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "multer": "^2.4.0",
     "sharp": "~0.32.6"
   },
