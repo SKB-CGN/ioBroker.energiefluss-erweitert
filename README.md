@@ -75,7 +75,7 @@ This adapter provides a dynamic and animated visualization of energy flows for a
 ## License
 MIT License
 
-Copyright (c) 2025-2026 SKB <info@skb-web.de>
+Copyright (c) 2025-2027 SKB <info@skb-web.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
