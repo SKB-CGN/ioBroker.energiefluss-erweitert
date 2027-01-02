@@ -1,10 +1,10 @@
 {
-    "accessKeyTx": "Use a tecla de acesso do navegador 'e' dentro da visualização ao vivo para acessar a página de configuração novamente.",
-    "donate": "Se você gosta deste adaptador, considere fazer uma doação para apoiar meu trabalho.",
-    "ex_password": "Defina uma senha para proteger a configuração dentro do espaço de trabalho",
-    "introTx": "Para configurar o adaptador, abra-o através do link da instância. Lá você encontrará a roda de configuração!",
-    "keyCombinationTx": "combinação de teclas",
-    "lostConfigTx": "Se você desativou a roda de configuração e precisa acessar novamente a configuração, siga as etapas:",
-    "main_settings": "Configurações principais",
+    "accessKeyTx": "Use a tecla de acesso do navegador “e” na visualização ao vivo para voltar à página de configuração.",
+    "donate": "Se este adaptador for útil, considere fazer uma doação para apoiar o meu trabalho.",
+    "ex_password": "Definir uma senha para proteger a configuração na área de trabalho",
+    "introTx": "Para configurar o adaptador, abra-o pelo link da instância. Lá está a roda de configuração!",
+    "keyCombinationTx": "Combinação de teclas",
+    "lostConfigTx": "Se a roda de configuração foi desativada e é preciso acessar a configuração novamente, siga estas etapas:",
+    "main_settings": "Configurações gerais",
     "password": "Senha"
 }
