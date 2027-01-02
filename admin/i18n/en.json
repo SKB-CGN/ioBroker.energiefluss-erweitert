@@ -1,6 +1,5 @@
 {
     "accessKeyTx": "Use the browser access key 'e' inside the live view, to reach out to the config page again.",
-    "browserTx": "Browser",
     "donate": "If you like this adapter, please consider making a donation to support my work.",
     "ex_password": "Set a password, to protect the configuration inside the workspace",
     "introTx": "To configure the adapter, please open it via the instance link. There you will find the configuration wheel!",
