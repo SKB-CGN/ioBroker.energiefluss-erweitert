@@ -1,11 +1,10 @@
 {
-    "accessKeyTx": "Utilice la clave de acceso del navegador 'e' dentro de la vista en vivo para acceder a la página de configuración nuevamente.",
-    "browserTx": "Navegador",
-    "donate": "Si le gusta este adaptador, considere hacer una donación para apoyar mi trabajo.",
-    "ex_password": "Establecer una contraseña, para proteger la configuración dentro del espacio de trabajo",
-    "introTx": "Para configurar el adaptador, ábralo a través del enlace de la instancia. ¡Allí encontrarás la rueda de configuración!",
-    "keyCombinationTx": "combinación de teclas",
-    "lostConfigTx": "Si deshabilitó la rueda de configuración y necesita acceder nuevamente a la configuración, siga los pasos:",
+    "accessKeyTx": "En la vista en vivo, use la tecla de acceso del navegador «e» para volver a la página de configuración.",
+    "donate": "Si este adaptador le resulta útil, puede apoyar mi trabajo con una donación.",
+    "ex_password": "Establezca una contraseña para proteger la configuración en el área de trabajo",
+    "introTx": "Para configurar el adaptador, ábralo mediante el enlace de la instancia. Allí encontrará la rueda de configuración.",
+    "keyCombinationTx": "Combinación de teclas",
+    "lostConfigTx": "Si se ha desactivado la rueda de configuración y necesita volver a acceder a la configuración, siga estos pasos:",
     "main_settings": "Configuración principal",
     "password": "Contraseña"
 }

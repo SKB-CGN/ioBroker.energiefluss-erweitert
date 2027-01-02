@@ -33,6 +33,10 @@ This adapter provides a dynamic and animated visualization of energy flows for a
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+- (@Apollon77) Revised all texts and the translations
+
 ### 0.8.3 (2026-08-07)
 - (copilot) Adapter requires node.js >= 22 now
 - Added: Animation duration for 'Power-saving'-mode editable. Defaults to 1200ms.

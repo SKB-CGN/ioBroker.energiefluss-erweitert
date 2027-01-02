@@ -1,11 +1,10 @@
 {
-    "accessKeyTx": "Użyj klawisza dostępu przeglądarki „e” w podglądzie na żywo, aby ponownie otworzyć stronę konfiguracji.",
-    "browserTx": "Przeglądarka",
-    "donate": "Jeśli podoba Ci się ten adapter, rozważ przekazanie darowizny na wsparcie mojej pracy.",
-    "ex_password": "Ustaw hasło, aby chronić konfigurację w obszarze roboczym",
-    "introTx": "Aby skonfigurować adapter należy go otworzyć poprzez link instancji. Tam znajdziesz koło konfiguracyjne!",
-    "keyCombinationTx": "kombinacja klawiszy",
-    "lostConfigTx": "Jeśli wyłączyłeś koło konfiguracyjne i potrzebujesz ponownego dostępu do konfiguracji, wykonaj następujące kroki:",
-    "main_settings": "Główne ustawienia",
+    "accessKeyTx": "Aby wrócić do strony konfiguracji, należy w widoku na żywo użyć klawisza dostępu przeglądarki „e”.",
+    "donate": "Jeśli adapter się podoba, proszę rozważyć darowiznę na wsparcie mojej pracy.",
+    "ex_password": "Ustawienie hasła chroniącego konfigurację w obszarze roboczym",
+    "introTx": "Aby skonfigurować adapter, należy otworzyć go przez link instancji. Tam znajduje się koło konfiguracji!",
+    "keyCombinationTx": "Kombinacja klawiszy",
+    "lostConfigTx": "Jeśli koło konfiguracji zostało wyłączone, a potrzebny jest ponowny dostęp do konfiguracji, należy wykonać następujące kroki:",
+    "main_settings": "Ustawienia główne",
     "password": "Hasło"
 }
